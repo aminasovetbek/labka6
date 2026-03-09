@@ -1,0 +1,5 @@
+n = int(input())
+numbers = list(map(int, input().split()))
+unique = set(numbers)
+unique_numbers = sorted(unique)
+print(*unique_numbers)
